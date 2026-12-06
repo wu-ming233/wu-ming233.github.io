@@ -22,7 +22,7 @@ repository               : "wu-ming233.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
+  avatar           : "ai2_photo.jpg"
   name             : "Zijian Chen"
   pronouns         : # example: "she/her"  
   bio              : # "Undergraduate student in CS<br> at the University of Waterloo"
