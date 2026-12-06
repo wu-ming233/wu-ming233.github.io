@@ -24,7 +24,7 @@ redirect_from:
   </ul>
 </div>
 
-Hello! I am Zijian ("Steven"), an undergraduate student at the [University of Waterloo](https://cs.uwaterloo.ca/), where I work with Prof. [Victor Zhong](https://www.victorzhong.com/) and Prof. [Jimmy Lin](https://cs.uwaterloo.ca/~jimmylin/) in their labs. I am also a research intern at the [Allen Institute for AI](https://allenai.org/), advised by Prof. [Akari Asai](https://akariasai.github.io/) and [Pradeep Dasigi](https://pdasigi.github.io/).
+Hello! I am Zijian ("Steven"), an undergraduate student at the [University of Waterloo](https://cs.uwaterloo.ca/). I am also a research intern at the [Allen Institute for AI](https://allenai.org/). I am lucky to be advised by Prof. [Victor Zhong](https://www.victorzhong.com/), Prof. [Akari Asai](https://akariasai.github.io/) and [Pradeep Dasigi](https://pdasigi.github.io/).
 
 My research spans Information Retrieval (IR) and Natural Language Processing (NLP): I work to jointly advance retrieval systems specialized for agents, and agents that make more effective use of retrieval systems.
 
