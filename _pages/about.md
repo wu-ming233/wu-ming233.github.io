@@ -24,12 +24,31 @@ redirect_from:
   </ul>
 </div>
 
-Hello! I am Zijian ("Steven"), an undergraduate student at the [University of Waterloo](https://cs.uwaterloo.ca/). I am lucky to be advised by Prof. [Jimmy Lin](https://cs.uwaterloo.ca/~jimmylin/) and Prof. [Victor Zhong](https://www.victorzhong.com/) in their labs, and by Prof. [Akari Asai](https://akariasai.github.io/) while interning at the [Allen Institute for AI](https://allenai.org/).
+Hello! I am Zijian ("Steven"), an undergraduate student at the [University of Waterloo](https://cs.uwaterloo.ca/), where I work with Prof. [Victor Zhong](https://www.victorzhong.com/) and Prof. [Jimmy Lin](https://cs.uwaterloo.ca/~jimmylin/) in their labs. I am also a research intern at the [Allen Institute for AI](https://allenai.org/), advised by Prof. [Akari Asai](https://akariasai.github.io/) and [Pradeep Dasigi](https://pdasigi.github.io/).
 
 My research spans Information Retrieval (IR) and Natural Language Processing (NLP): I work to jointly advance retrieval systems specialized for agents, and agents that make more effective use of retrieval systems.
 
 </div>
 # Publications
+
+<div class="publication-box" markdown="1">
+
+### [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://allenai.org/blog/dr-tulu2)
+
+<div class="publication-content" markdown="1">
+<u>Zijian Chen</u>, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai
+</div>
+<div class="publication-bottom">
+<span class="publication-metadata">Preprint, 2026.</span>
+<div class="publication-links">
+<a href="https://allenai.org/papers/dr-tulu2" class="btn-pub">Paper</a>
+<a href="https://github.com/allenai/dr-tulu2" class="btn-pub">Code</a>
+<a href="https://huggingface.co/allenai/DR-Tulu2-4B" class="btn-pub">Model</a>
+<a href="https://allenai.org/blog/dr-tulu2" class="btn-pub">Ai2 Blog</a>
+</div>
+</div>
+
+</div>
 
 <div class="publication-box" markdown="1">
 
