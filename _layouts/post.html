@@ -1,0 +1,45 @@
+---
+layout: default
+---
+
+<main class="post">
+  <a class="post__home" href="{{ '/' | relative_url }}" aria-label="Back to {{ site.title | escape }}’s homepage">
+    <span aria-hidden="true">←</span> {{ site.title | escape }}
+  </a>
+
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <header class="post__header">
+      <h1 itemprop="headline">{{ page.title | escape }}</h1>
+      <p>
+        <time itemprop="datePublished" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        {% if page.read_time %}
+          <span aria-hidden="true">·</span> {% include read-time.html %}
+        {% endif %}
+      </p>
+    </header>
+
+    <div class="post__body" itemprop="articleBody">
+      {{ content }}
+    </div>
+
+    <footer class="post__footer">
+      {% include page__taxonomy.html %}
+      {% if page.share %}{% include social-share.html %}{% endif %}
+    </footer>
+
+    {% if page.previous or page.next %}
+      <nav class="post__pagination" aria-label="Other posts">
+        {% if page.previous %}
+          <a rel="prev" href="{{ page.previous.url | relative_url }}">←&nbsp;{{ page.previous.title | escape }}</a>
+        {% endif %}
+        {% if page.next %}
+          <a rel="next" href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }}&nbsp;→</a>
+        {% endif %}
+      </nav>
+    {% endif %}
+
+    {% if site.comments.provider and page.comments %}
+      {% include comments.html %}
+    {% endif %}
+  </article>
+</main>

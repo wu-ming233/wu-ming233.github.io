@@ -5,62 +5,7 @@ permalink: /posts/pop-music-history/
 tags:
   - music
   - notes
-author_profile: true
 ---
-
-<style>
-/* Custom header sizing for this page only */
-h1 {
-  font-size: 2.2em !important;
-  margin-top: 1.5em !important;
-  margin-bottom: 0.8em !important;
-}
-
-h2 {
-  font-size: 1.8em !important;
-  margin-top: 1.3em !important;
-  margin-bottom: 0.7em !important;
-}
-
-h3 {
-  font-size: 1.5em !important;
-  margin-top: 1.2em !important;
-  margin-bottom: 0.6em !important;
-}
-
-h4 {
-  font-size: 1.3em !important;
-  margin-top: 1.1em !important;
-  margin-bottom: 0.5em !important;
-}
-
-h5 {
-  font-size: 1.1em !important;
-  margin-top: 1em !important;
-  margin-bottom: 0.4em !important;
-}
-
-h6 {
-  font-size: 1em !important;
-  margin-top: 0.9em !important;
-  margin-bottom: 0.3em !important;
-}
-
-/* Dark mode compatibility */
-@media (prefers-color-scheme: dark) {
-  h1, h2, h3, h4, h5, h6 {
-    color: inherit;
-  }
-}
-
-.dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6,
-[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3, 
-[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6,
-body.dark-mode h1, body.dark-mode h2, body.dark-mode h3, 
-body.dark-mode h4, body.dark-mode h5, body.dark-mode h6 {
-  color: inherit;
-}
-</style>
 
 I am an avid music history enthusiast who spends an embarrassing amount of free time watching documentaries about famous (and delightfully infamous) bands and figures, while attempting to listen to and reproduce their music with varying degrees of success.
 
@@ -459,7 +404,7 @@ In 1948, WDIA Memphis began airing exclusively Black music, tapping into a loyal
 
 This allowed for greater crossover into mainstream markets, particularly among the children of the post-war baby boom.
 
-![](/images/music140/Pasted image 20230530193856.png)
+{% comment %}Missing image: /images/music140/Pasted image 20230530193856.png{% endcomment %}
 
 ### The Baby Boom and Youth Culture
 
@@ -524,7 +469,7 @@ The term "Rock 'n' Roll" is most commonly attributed to Alan Freed, a disc jocke
 
 One of the earliest performers to bridge these styles was Bill Haley. Originally part of a Western Swing band called the Saddlemen, Haley sensed the shifting tides and began experimenting with R&B-infused arrangements. Hits like "Crazy Man, Crazy" and "Shake, Rattle and Roll" offered early examples of this hybrid style, but it was "Rock Around the Clock" that defined the new genre.
 
-###### Bill Haley and the Comets: "Rock Around The Clock" (1954, Freedman / Myers)
+#### Bill Haley and the Comets: "Rock Around The Clock" (1954, Freedman / Myers)
 
 ![](/images/music140/Pasted image 20230606193635.png)
 
@@ -823,7 +768,9 @@ The definitive Surf Rock band:
 
 Brian Wilson, the band’s creative heart, would later lead them toward more ambitious musical territory. But for now, Surf Music kept Rock ‘n’ Roll’s flame alive during the quiet years before The Beatles changed everything.
 
+{% comment %}
 Here is a polished and seamlessly connected version of **Class 7** and **Class 8**, consistent with the tone, clarity, and flow of your earlier sections. All original content and images are retained, and transitions are added where necessary to maintain narrative continuity.
+{% endcomment %}
 
 ---
 

@@ -70,10 +70,10 @@ Xuye Liu, Hosna Oyarhoseini, Nandan Thakur, Crystina Zhang, Luyu Gao, Wenhu Chen
 <u>Zijian Chen</u>, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari&nbsp;Asai
 </div>
 <div class="publication-bottom">
-<span class="publication-metadata">Preprint, 2026.</span>
+<span class="publication-metadata">Preprint 2026.</span>
 <div class="publication-links">
 <a href="https://allenai.org/papers/dr-tulu2" class="btn-pub btn-pub--paper">Paper</a>
-<a href="https://github.com/allenai/dr-tulu2" class="btn-pub">Code</a>
+<a href="https://github.com/allenai/dr-tulu2" class="btn-pub">Code <span class="github-star-count" data-repo="allenai/dr-tulu2"></span></a>
 <a href="https://huggingface.co/allenai/DR-Tulu2-4B" class="btn-pub">Model</a>
 </div>
 </div>

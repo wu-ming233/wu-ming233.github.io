@@ -41,7 +41,7 @@
         border-radius: 8px;
     }
 
-    {% if page.url == "/" %}
+    {% if page.url == "/" or page.layout == "post" %}
     body {
         --research-ink: #272b31;
         --research-muted: #565c65;

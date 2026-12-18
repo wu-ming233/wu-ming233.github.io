@@ -1,0 +1,211 @@
+/* The theme script already reserves the footer's height and top margin. */
+html.js body:has(> .post) {
+  padding-bottom: 0;
+}
+
+.post {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  overflow-wrap: anywhere;
+
+  a {
+    text-underline-offset: 0.16em;
+
+    &:hover {
+      color: var(--research-ink);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--research-accent);
+      outline-offset: 3px;
+    }
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--research-ink);
+    text-wrap: balance;
+  }
+}
+
+.post__home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  span {
+    font-size: 1.35em;
+    line-height: 1;
+  }
+}
+
+.post__header {
+  margin: 1.4rem 0 1.65rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--research-rule);
+
+  h1 {
+    margin: 0;
+    font-size: clamp(1.85rem, 5vw, 2.2rem);
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+  }
+
+  p {
+    margin: 0.65rem 0 0;
+    color: var(--research-muted);
+    font-size: 0.87rem;
+  }
+
+  span {
+    margin: 0 0.35em;
+  }
+}
+
+.post__body {
+  font-size: clamp(1rem, 17px, 1.125rem);
+  line-height: 1.7;
+
+  p {
+    text-wrap: pretty;
+  }
+
+  p, ul, ol, blockquote {
+    margin: 0 0 1.15em;
+  }
+
+  ul, ol {
+    padding-left: 1.45em;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+    padding-left: 0.15em;
+  }
+
+  li > ul, li > ol {
+    margin: 0.35em 0;
+  }
+
+  h2, h3, h4, h5, h6 {
+    margin: 1.7em 0 0.6em;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+  }
+
+  h2 {
+    font-size: 1.55em;
+    letter-spacing: -0.025em;
+  }
+
+  h3 {
+    font-size: 1.22em;
+  }
+
+  h4, h5, h6 {
+    font-size: 1.05em;
+  }
+
+  h2 + h3, h3 + h4 {
+    margin-top: 0.9em;
+  }
+
+  hr {
+    margin: 2.15rem 0;
+    border-color: var(--research-rule);
+  }
+
+  hr + h2, hr + h3, hr + h4 {
+    margin-top: 0;
+  }
+
+  blockquote {
+    padding-left: 1.15em;
+    border-left: 3px solid var(--research-accent);
+    color: var(--research-muted);
+  }
+
+  img:not(.emoji) {
+    display: block;
+    margin: 1.5em auto;
+    max-height: 70vh;
+    object-fit: contain;
+  }
+
+  table {
+    font-size: 0.9em;
+  }
+}
+
+.post__footer, .post__pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--research-rule);
+  font-size: 0.88rem;
+}
+
+.post__footer {
+  color: var(--research-muted);
+
+  .page__taxonomy, .page__share, .page__share-title {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .page__taxonomy-item {
+    margin: 0 0.45em 0 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .page__share {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .page__share-title {
+    color: inherit;
+    font-size: 1em;
+    text-transform: none;
+  }
+
+  .btn {
+    margin: 0;
+    padding: 0.4em;
+    font-size: 1.1em;
+    background: transparent;
+    color: var(--research-accent) !important;
+
+    &:hover {
+      background: var(--research-wash);
+    }
+
+    span {
+      @extend .visually-hidden;
+    }
+  }
+}
+
+.post__pagination {
+  align-items: flex-start;
+
+  a {
+    text-wrap: balance;
+  }
+
+  a[rel="next"] {
+    margin-left: auto;
+    text-align: right;
+  }
+}

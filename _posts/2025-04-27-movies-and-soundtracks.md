@@ -5,68 +5,13 @@ permalink: /posts/movies-and-soundtracks/
 tags:
   - music
   - notes
-author_profile: true
 ---
-
-<style>
-/* Custom header sizing for this page only */
-h1 {
-  font-size: 2.2em !important;
-  margin-top: 1.5em !important;
-  margin-bottom: 0.8em !important;
-}
-
-h2 {
-  font-size: 1.8em !important;
-  margin-top: 1.3em !important;
-  margin-bottom: 0.7em !important;
-}
-
-h3 {
-  font-size: 1.5em !important;
-  margin-top: 1.2em !important;
-  margin-bottom: 0.6em !important;
-}
-
-h4 {
-  font-size: 1.3em !important;
-  margin-top: 1.1em !important;
-  margin-bottom: 0.5em !important;
-}
-
-h5 {
-  font-size: 1.1em !important;
-  margin-top: 1em !important;
-  margin-bottom: 0.4em !important;
-}
-
-h6 {
-  font-size: 1em !important;
-  margin-top: 0.9em !important;
-  margin-bottom: 0.3em !important;
-}
-
-/* Dark mode compatibility */
-@media (prefers-color-scheme: dark) {
-  h1, h2, h3, h4, h5, h6 {
-    color: inherit;
-  }
-}
-
-.dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6,
-[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3, 
-[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6,
-body.dark-mode h1, body.dark-mode h2, body.dark-mode h3, 
-body.dark-mode h4, body.dark-mode h5, body.dark-mode h6 {
-  color: inherit;
-}
-</style>
 
 Being born as an "older" Generation Z, I was fortunate to grow up without iPads and smartphones for the first decade of my life. However, kids are naturally drawn to screens; for young me, it was the movie theater.
 
 I'm not sure if you've ever been trapped in a highly restrained, dark, noisy, and crowded space for 14 hours straight, but I'm sure you have if you've ever flown from Canada to Asia. What made it worse was when the flight attendant cheerfully informed passengers that they no longer provided earphones; apparently, budget cuts had reached new heights at 30,000 feet. That's how I gained my first thorough understanding of how utterly lifeless a movie can be without sound. Watching Tom Cruise's lips move silently while he presumably saved the world was, in some sense, more confusing than inspiring.
 
-This experience motivated my exploration into film music. The University of Waterloo offers [a fascinating course on soundtracks](https://uwaterloo.ca/music/sites/default/files/uploads/files/music_246_-_s._wood_-_w22_-_accessible.pdf), taught by professional film score composer Simon Wood. As an avid music history enthusiast, this course not only satisfied my curiosity about film score history, but also revealed the various connections between modern pop music and motion pictures. If you're interested, I have a separate [post on modern pop music history](https://wu-ming233.github.io/posts/pop-music-history/).
+This experience motivated my exploration into film music. The University of Waterloo offers [a fascinating course on soundtracks](https://uwaterloo.ca/music/sites/default/files/uploads/files/music_246_-_s._wood_-_w22_-_accessible.pdf), taught by professional film score composer Simon Wood. As an avid music history enthusiast, this course not only satisfied my curiosity about film score history, but also revealed the various connections between modern pop music and motion pictures. If you're interested, I have a separate [post on modern pop music history]({% post_url 2023-08-27-pop-music-history %}).
 
 This document, adapted from my course notes, presents a journey through the evolution of film music, from the silent era's live accompaniments to today's hybrid orchestral scores. We'll explore how composers like Max Steiner, Bernard Herrmann, and Hans Zimmer shaped the language of cinema, and discover how music doesn't just accompany films, but fundamentally transforms how we experience stories on screen.
 
@@ -345,7 +290,7 @@ Ripley battles aliens while trying to save a girl and reach their ship. The pred
 
 ---
 
-# Technical Details: How It's Done
+## Technical Details: How It's Done
 
 How are films actually produced?
 
@@ -471,7 +416,7 @@ Baroque's polyphonic complexity gave way to melody plus chords. **Melody and emo
 
 ---
 
-# Progression of Movies
+## Progression of Movies
 
 ## THE SILENT ERA (1895-1927)
 
@@ -938,7 +883,8 @@ Why black and white again when *Robin Hood* (1938) was in color? Similar to soun
 
 Big studios had difficulties accepting "modernism":
 
-> [!quote] Quotation from Palmer, Christopher: Miklós Rózsa. A Sketch Of His Life And Work. (1975)
+> **Quotation from Palmer, Christopher: Miklós Rózsa. A Sketch Of His Life And Work. (1975)**
+>
 > "When it was pointed out by the head of Paramount's music department that the score for "Double Indemnity" (1944) was anything but "attractive", Rózsa shot back that the film was about ugly people doing vicious things to each other and the music reflected precisely that. Paramount's music director was furious, but Rózsa enjoyed the support of the director Billy Wilder, and the music remained as Rózsa wanted."
 
 ---
@@ -1049,7 +995,7 @@ Laura's theme was used frequently until this point for anything about Laura. How
 
 ---
 
-# The 1950s
+## The 1950s
 
 ### End of the Studio System
 
@@ -1252,7 +1198,7 @@ His last movie was *Taxi Driver* (1975). Herrmann returned to the U.S. to make t
 
 ---
 
-# The 1960s
+## The 1960s
 ![](/images/music246/Pasted image 20250320193933.png)
 
 The 1960s was a chaotic period for the U.S.: civil rights movement, Vietnam War (first time people didn't want to fight), "generational gap" with most young people disagreeing with previous generations and wanting to break the status quo. Young people were major movie audiences.
@@ -1407,7 +1353,7 @@ At ending, protagonist found proof humans existed before apes on Earth, but ape 
 Jerry Goldsmith had 18 Academy Award nominations, winning in 1977 for "The Omen." Closely associated with Star Trek franchise.
 
 
-# The 1970s
+## The 1970s
 
 We said the 1960s saw increased film costs as the big studio system collapsed. However, in the 1970s, filmmaking costs really rocketed:
 
@@ -1532,7 +1478,7 @@ More orchestras started playing film music, frequently playing Williams' music b
 
 That's why John Williams is this famous.
 
-# 1980s
+## 1980s
 
 The 1980s operated under John Williams' shadow. All film scores were strongly influenced by Williams' work. Composers moved back to orchestra as starting point. Neo-Romantic fused with modernism elements became dominant film music style. Main themes tend to be tonal.
 
